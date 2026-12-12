@@ -36,7 +36,7 @@ footer{background:#171717;color:#fff;padding:45px 7%;display:grid;grid-template-
 <main id="home">
 <section class="hero"><div><div class="eyebrow">THE NEW COLLECTION</div><h1>Dress like<br>you mean it.</h1><p>Everyday essentials. Effortless style. Discover thoughtfully selected fashion made to move with you.</p><a class="btn" href="#shop">Explore Collection&nbsp; →</a></div><div class="hero-art" role="img" aria-label="Minimal fashion editorial artwork"></div></section>
 <section class="section" id="shop"><div class="section-head"><div><div class="eyebrow">CURATED FOR YOU</div><h2>Shop the collection</h2><div class="sub">A fresh edit of everyday favourites.</div></div><div class="sub">TRENDORA / 2026</div></div>
-<div class="filters"><button class="filter active" onclick="filterProducts('All',this)">ALL</button><button class="filter" onclick="filterProducts('T-Shirts',this)">T-SHIRTS</button><button class="filter" onclick="filterProducts('Shirts',this)">SHIRTS</button><button class="filter" onclick="filterProducts('Hoodies',this)">HOODIES</button><button class="filter" onclick="filterProducts('Accessories',this)">ACCESSORIES</button></div>
+<div class="filters"><button class="filter active" onclick="filterProducts('All',this)">ALL</button><button class="filter" onclick="filterProducts('T-Shirts',this)">T-SHIRTS</button><button class="filter" onclick="filterProducts('Shirts',this)">SHIRTS</button><button class="filter" onclick="filterProducts('Hoodies',this)">HOODIES</button><button class="filter" onclick="filterProducts('Accessories',this)">ACCESSORIES</button><button class="filter" onclick="filterProducts('Jackets',this)">JACKETS</button></div>
 <div class="products" id="products"></div></section>
 <section class="features"><div>✦<strong>CURATED STYLE</strong><span>Selected looks for everyday confidence</span></div><div>↗<strong>DELIVERY ACROSS BANGLADESH</strong><span>Delivery options at checkout</span></div><div>♡<strong>HERE TO HELP</strong><span>Friendly support for your orders</span></div></section>
 <section class="section about" id="about"><div class="about-art">Less, but better.</div><div><div class="eyebrow">THE TRENDORA STORY</div><h2>Style that feels like you.</h2><p class="sub" style="line-height:1.9">TRENDORA is a modern fashion destination focused on clean looks, versatile pieces and everyday confidence. Our collection is designed to make getting dressed feel simple.</p><a class="btn" href="#shop">Find your style</a></div></section>
@@ -52,7 +52,7 @@ const items=[
 {name:'Minimal Street Shirt',cat:'Shirts',price:1590,color:'#a78e7b',tag:''},
 {name:'Premium Pullover',cat:'Hoodies',price:1990,color:'#343b48',tag:'NEW'},
 {name:'Classic Cap',cat:'Accessories',price:550,color:'#292929',tag:''},
-{name:'Canvas Tote',cat:'Accessories',price:650,color:'#b8a78e',tag:''}
+{name:'Canvas Tote',{name:'Men\'s Olive Green Puffer Jacket',cat:'Jackets',price:1300,color:'#556B2F',tag:'NEW'},cat:'Accessories',price:650,color:'#b8a78e',tag:''}
 ];
 let cart=[];
 function render(list=items){document.getElementById('products').innerHTML=list.map(p=>`<article class="product"><div class="photo"><div class="garment" style="--g:${p.color}"></div>${p.tag?`<span class="tag">${p.tag}</span>`:''}</div><h3>${p.name}</h3><div class="price">৳${p.price.toLocaleString('en-BD')}</div><button class="add" onclick="add('${p.name}')">ADD TO BAG +</button></article>`).join('')}
