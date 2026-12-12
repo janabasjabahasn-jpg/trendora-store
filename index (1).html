@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TRENDORA — Modern Fashion</title>
+<style>
+:root{--ink:#171717;--muted:#777;--cream:#f6f4ef;--line:#e8e5de;--gold:#b99a62}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0}
+.top{background:#171717;color:#fff;text-align:center;padding:9px;font-size:11px;letter-spacing:1.8px}
+header{height:76px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:5}
+.logo{font-size:25px;font-weight:900;letter-spacing:4px}.logo span{color:var(--gold)}
+nav{display:flex;gap:28px;font-size:12px;letter-spacing:1px;text-transform:uppercase}.actions{display:flex;gap:18px;align-items:center;font-size:13px}
+.hero{background:var(--cream);min-height:510px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:55px 8%;gap:35px}
+.eyebrow{font-size:11px;letter-spacing:3px;color:var(--gold);font-weight:bold}.hero h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(42px,6vw,76px);line-height:1.02;margin:18px 0}.hero p{color:#666;line-height:1.8;max-width:420px;font-size:14px}
+.btn{display:inline-block;background:#171717;color:#fff;padding:15px 25px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;margin-top:18px}.hero-art{height:390px;background:linear-gradient(140deg,#d6d0c5,#8e877e);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.hero-art:before{content:"";width:46%;height:85%;background:linear-gradient(110deg,#222,#555 45%,#191919);clip-path:polygon(25% 0,75% 0,100% 25%,83% 40%,78% 100%,22% 100%,17% 40%,0 25%);filter:drop-shadow(15px 18px 12px #5558)}
+.hero-art:after{content:"TRENDORA";position:absolute;bottom:20px;right:20px;color:#ffffffaa;letter-spacing:5px;font-size:12px}
+.section{padding:65px 7%}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px}.section h2{font:400 36px Georgia,serif;margin:8px 0}.sub{color:var(--muted);font-size:13px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:25px}.filter{padding:9px 15px;border:1px solid var(--line);background:white;font-size:11px;letter-spacing:1px}.filter.active{background:#171717;color:#fff}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{min-width:0}.photo{height:255px;background:#f1efea;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.garment{width:56%;height:76%;background:var(--g,#292929);clip-path:polygon(25% 0,75% 0,100% 24%,83% 39%,78% 100%,22% 100%,17% 39%,0 24%);filter:drop-shadow(7px 10px 8px #0002)}
+.tag{position:absolute;top:12px;left:12px;background:#fff;padding:6px 9px;font-size:9px;letter-spacing:1px}
+.product h3{font-size:13px;font-weight:500;margin:13px 0 6px}.price{font-size:13px;font-weight:bold}.old{color:#999;text-decoration:line-through;font-weight:normal;margin-left:7px}.add{width:100%;padding:11px;margin-top:11px;background:#171717;color:#fff;font-size:10px;letter-spacing:1px}
+.features{background:#f7f6f2;display:grid;grid-template-columns:repeat(3,1fr);padding:28px 7%;gap:20px;text-align:center}.features strong{display:block;font-size:12px;letter-spacing:1px;margin:8px}.features span{font-size:11px;color:#777}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about-art{height:280px;background:linear-gradient(135deg,#d8d1c5,#777168);display:flex;align-items:center;justify-content:center;color:#fff;font:italic 40px Georgia}
+footer{background:#171717;color:#fff;padding:45px 7%;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}footer p,footer a{color:#aaa;font-size:12px;line-height:2}footer h4{font-size:11px;letter-spacing:2px}
+.cart-panel{position:fixed;right:0;top:0;width:min(390px,100%);height:100vh;background:white;z-index:10;box-shadow:-10px 0 40px #0002;padding:25px;transform:translateX(105%);transition:.25s;overflow:auto}.cart-panel.open{transform:translateX(0)}.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.cart-row{display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line);font-size:13px}.checkout{width:100%;padding:15px;background:#171717;color:white;margin-top:15px;letter-spacing:1px}.overlay{display:none;position:fixed;inset:0;background:#0006;z-index:9}.overlay.show{display:block}.empty{color:#777;font-size:13px;padding:25px 0}
+@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding:40px 7%}.hero-art{height:290px}.products{grid-template-columns:repeat(2,1fr);gap:14px}.photo{height:210px}.about{grid-template-columns:1fr}.features{grid-template-columns:1fr}footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/-1}}
+@media(max-width:420px){.logo{font-size:20px}.actions{gap:10px}.section{padding:45px 5%}.photo{height:175px}}
+</style>
+</head>
+<body>
+<div class="top">COMPLIMENTARY DELIVERY ON ORDERS OVER ৳3,000 · NEW SEASON, NEW STYLE</div>
+<header><a class="logo" href="#">TREN<span>D</span>ORA</a><nav><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">Our Story</a><a href="#contact">Contact</a></nav><div class="actions"><a href="#shop">Search</a><button onclick="toggleCart()">Bag (<b id="count">0</b>)</button></div></header>
+<main id="home">
+<section class="hero"><div><div class="eyebrow">THE NEW COLLECTION</div><h1>Dress like<br>you mean it.</h1><p>Everyday essentials. Effortless style. Discover thoughtfully selected fashion made to move with you.</p><a class="btn" href="#shop">Explore Collection&nbsp; →</a></div><div class="hero-art" role="img" aria-label="Minimal fashion editorial artwork"></div></section>
+<section class="section" id="shop"><div class="section-head"><div><div class="eyebrow">CURATED FOR YOU</div><h2>Shop the collection</h2><div class="sub">A fresh edit of everyday favourites.</div></div><div class="sub">TRENDORA / 2026</div></div>
+<div class="filters"><button class="filter active" onclick="filterProducts('All',this)">ALL</button><button class="filter" onclick="filterProducts('T-Shirts',this)">T-SHIRTS</button><button class="filter" onclick="filterProducts('Shirts',this)">SHIRTS</button><button class="filter" onclick="filterProducts('Hoodies',this)">HOODIES</button><button class="filter" onclick="filterProducts('Accessories',this)">ACCESSORIES</button></div>
+<div class="products" id="products"></div></section>
+<section class="features"><div>✦<strong>CURATED STYLE</strong><span>Selected looks for everyday confidence</span></div><div>↗<strong>DELIVERY ACROSS BANGLADESH</strong><span>Delivery options at checkout</span></div><div>♡<strong>HERE TO HELP</strong><span>Friendly support for your orders</span></div></section>
+<section class="section about" id="about"><div class="about-art">Less, but better.</div><div><div class="eyebrow">THE TRENDORA STORY</div><h2>Style that feels like you.</h2><p class="sub" style="line-height:1.9">TRENDORA is a modern fashion destination focused on clean looks, versatile pieces and everyday confidence. Our collection is designed to make getting dressed feel simple.</p><a class="btn" href="#shop">Find your style</a></div></section>
+</main>
+<footer id="contact"><div><div class="logo">TREN<span style="color:#b99a62">D</span>ORA</div><p>Modern essentials. Timeless confidence.<br>Dhaka, Bangladesh</p></div><div><h4>EXPLORE</h4><p><a href="#shop">Shop all</a><br><a href="#about">Our story</a></p></div><div><h4>CONTACT</h4><p>Phone: Add your number<br>Email: Add your email<br>Facebook: Add your page link</p></div></footer>
+<div class="overlay" id="overlay" onclick="toggleCart()"></div><aside class="cart-panel" id="cart"><div class="cart-head"><b>YOUR BAG</b><button onclick="toggleCart()">✕</button></div><div id="cartitems"><div class="empty">Your bag is currently empty.</div></div><div id="total"></div><button class="checkout" onclick="checkout()">CONTINUE TO ORDER</button><p class="sub">Demo checkout: connect your phone/WhatsApp and payment provider before accepting real orders.</p></aside>
+<script>
+const items=[
+{name:'Essential Oversized Tee',cat:'T-Shirts',price:850,color:'#242424',tag:'BESTSELLER'},
+{name:'Classic Oxford Shirt',cat:'Shirts',price:1450,color:'#d8d5ce',tag:'NEW'},
+{name:'Everyday Hoodie',cat:'Hoodies',price:1850,color:'#6b6c70',tag:'POPULAR'},
+{name:'Relaxed Fit Tee',cat:'T-Shirts',price:790,color:'#8d9a91',tag:''},
+{name:'Minimal Street Shirt',cat:'Shirts',price:1590,color:'#a78e7b',tag:''},
+{name:'Premium Pullover',cat:'Hoodies',price:1990,color:'#343b48',tag:'NEW'},
+{name:'Classic Cap',cat:'Accessories',price:550,color:'#292929',tag:''},
+{name:'Canvas Tote',cat:'Accessories',price:650,color:'#b8a78e',tag:''}
+];
+let cart=[];
+function render(list=items){document.getElementById('products').innerHTML=list.map(p=>`<article class="product"><div class="photo"><div class="garment" style="--g:${p.color}"></div>${p.tag?`<span class="tag">${p.tag}</span>`:''}</div><h3>${p.name}</h3><div class="price">৳${p.price.toLocaleString('en-BD')}</div><button class="add" onclick="add('${p.name}')">ADD TO BAG +</button></article>`).join('')}
+function filterProducts(cat,el){document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));el.classList.add('active');render(cat==='All'?items:items.filter(x=>x.cat===cat))}
+function add(name){let p=items.find(x=>x.name===name);let row=cart.find(x=>x.name===name);row?row.qty++:cart.push({...p,qty:1});updateCart()}
+function updateCart(){document.getElementById('count').textContent=cart.reduce((s,x)=>s+x.qty,0);document.getElementById('cartitems').innerHTML=cart.length?cart.map(x=>`<div class="cart-row"><span>${x.name}<br><small>৳${x.price} × ${x.qty}</small></span><span>৳${(x.price*x.qty).toLocaleString('en-BD')} <button onclick="removeItem('${x.name}')"> × </button></span></div>`).join(''):'<div class="empty">Your bag is currently empty.</div>';let sum=cart.reduce((s,x)=>s+x.price*x.qty,0);document.getElementById('total').innerHTML=cart.length?`<p><b>Subtotal: ৳${sum.toLocaleString('en-BD')}</b></p>`:''}
+function removeItem(name){cart=cart.filter(x=>x.name!==name);updateCart()}
+function toggleCart(){document.getElementById('cart').classList.toggle('open');document.getElementById('overlay').classList.toggle('show')}
+function checkout(){if(!cart.length){alert('Your bag is empty.');return}alert('This is a website preview. Add your real phone/WhatsApp number and checkout details to receive customer orders.');}
+render();
+</script>
+</body></html>
