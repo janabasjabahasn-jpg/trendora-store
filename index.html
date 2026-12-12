@@ -52,7 +52,8 @@ const items=[
 {name:'Minimal Street Shirt',cat:'Shirts',price:1590,color:'#a78e7b',tag:''},
 {name:'Premium Pullover',cat:'Hoodies',price:1990,color:'#343b48',tag:'NEW'},
 {name:'Classic Cap',cat:'Accessories',price:550,color:'#292929',tag:''},
-{name:'Canvas Tote',{name:'Men\'s Olive Green Puffer Jacket',cat:'Jackets',price:1300,color:'#556B2F',tag:'NEW'},cat:'Accessories',price:650,color:'#b8a78e',tag:''}
+{name:'Canvas Tote',cat:'Accessories',price:650,color:'#b8a78e',tag:''},
+{name:'Men\'s Olive Green Puffer Jacket',cat:'Jackets',price:1300,color:'#556B2F',tag:'NEW'}  
 ];
 let cart=[];
 function render(list=items){document.getElementById('products').innerHTML=list.map(p=>`<article class="product"><div class="photo"><div class="garment" style="--g:${p.color}"></div>${p.tag?`<span class="tag">${p.tag}</span>`:''}</div><h3>${p.name}</h3><div class="price">৳${p.price.toLocaleString('en-BD')}</div><button class="add" onclick="add('${p.name}')">ADD TO BAG +</button></article>`).join('')}
